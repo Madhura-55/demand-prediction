@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+xgboost
+prophet
+pymongo
+python-dotenv
